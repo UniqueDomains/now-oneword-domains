@@ -1,14 +1,14 @@
-# 73,903 Available One-Word .now Domains
+# 77,325 Available One-Word .now Domains
 
-73,903 one-word .now names are free to register today, from $10.81 the first year at Porkbun. Renewal there $31.41, three times the first year. 87 .now sales in the last 12 months, median $338.
+77,325 one-word .now names are free to register today, from $10.81 the first year at Porkbun. Renewal there $31.41, three times the first year. 87 .now sales in the last 12 months, median $338.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 73,903 names at unique.domains/tld/now](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/now-oneword-domains/stargazers)
+**[See all 77,325 names at unique.domains/tld/now](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/now-oneword-domains/stargazers)
 
 **How many one-word .now domains are still available?**
 
-73,903 of the 94,043 .now names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+77,325 of the 97,637 .now names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .now domain cost?**
 
@@ -46,20 +46,20 @@ The first 20 names of the file in alphabetical order.
 | abietine.now     | available | $38.99         | $38.99        | low    | 8      |
 | abuser.now       | available | $38.98         | $49.98        | low    | 6      |
 | academician.now  | available | $31.25         | $31.25        | low    | 11     |
-| accelerating.now | available | $38.99         | $38.99        | low    | 12     |
 | acceptable.now   | available | $38.99         | $38.99        | low    | 10     |
+| acher.now        | available | $38.99         | $38.99        | low    | 5      |
 | actinal.now      | available | $38.99         | $38.99        | low    | 7      |
 | actors.now       | premium   | $100.50        | —             | low    | 6      |
 | adore.now        | resell    | —              | —             | low    | 5      |
 | aerate.now       | available | $38.98         | $49.98        | low    | 6      |
 | afflatus.now     | available | $38.99         | $38.99        | low    | 8      |
 | afresh.now       | resell    | —              | —             | low    | 6      |
-| aftermarket.now  | resell    | —              | —             | low    | 11     |
 | afterward.now    | available | $38.99         | $38.99        | low    | 9      |
 | afterword.now    | available | $31.25         | $31.25        | low    | 9      |
 | agroindustry.now | available | $31.25         | $31.25        | low    | 12     |
 | ahl.now          | premium   | $103.70        | $103.70       | low    | 3      |
 | ail.now          | premium   | $130           | $130          | low    | 3      |
+| alcedo.now       | available | $38.99         | $38.99        | low    | 6      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 53,578 names in the live list today.
+- The files hold 1,000 rows of the 58,310 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -118,6 +118,7 @@ One-word domains by ending:
 - [.nl](https://github.com/UniqueDomains/nl-oneword-domains), [page](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=related_tld_page)
