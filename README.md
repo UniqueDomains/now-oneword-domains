@@ -1,14 +1,14 @@
-# 77,325 Available One-Word .now Domains
+# 81,548 Available One-Word .now Domains
 
-77,325 one-word .now names are free to register today, from $10.81 the first year at Porkbun. Renewal there $31.41, three times the first year. 87 .now sales in the last 12 months, median $338.
+81,548 one-word .now names are free to register today, from $10.81 the first year at Porkbun. Renewal there $31.41, three times the first year. 87 .now sales in the last 12 months, median $338.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 77,325 names at unique.domains/tld/now](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/now-oneword-domains/stargazers)
+**[See all 81,548 names at unique.domains/tld/now](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.json) • [.com list (5,574 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (47,469 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/now-oneword-domains/stargazers)
 
 **How many one-word .now domains are still available?**
 
-77,325 of the 97,637 .now names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+81,548 of the 102,010 .now names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .now domain cost?**
 
@@ -40,7 +40,6 @@ The first 20 names of the file in alphabetical order.
 
 | domain           | status    | purchase_price | renewal_price | demand | length |
 | ---------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abaxial.now      | available | $40            | $49.98        | low    | 7      |
 | abbe.now         | available | $38.99         | $38.99        | low    | 4      |
 | abi.now          | premium   | $116           | $116          | low    | 3      |
 | abietine.now     | available | $38.99         | $38.99        | low    | 8      |
@@ -50,6 +49,7 @@ The first 20 names of the file in alphabetical order.
 | acher.now        | available | $38.99         | $38.99        | low    | 5      |
 | actinal.now      | available | $38.99         | $38.99        | low    | 7      |
 | actors.now       | premium   | $100.50        | —             | low    | 6      |
+| actrix.now       | available | $40            | —             | low    | 6      |
 | adore.now        | resell    | —              | —             | low    | 5      |
 | aerate.now       | available | $38.98         | $49.98        | low    | 6      |
 | afflatus.now     | available | $38.99         | $38.99        | low    | 8      |
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 58,310 names in the live list today.
+- The files hold 1,000 rows of the 62,914 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
