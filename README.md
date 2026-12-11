@@ -1,14 +1,14 @@
-# 94,001 Available One-Word .now Domains
+# 97,587 Available One-Word .now Domains
 
-94,001 one-word .now names are free to register today. Cheapest first year $31.25 at Spaceship, renewal $31.25 there. 87 .now sales in the last 12 months, median $338.
+97,587 one-word .now names are free to register today. Cheapest first year $31.25 at Spaceship, renewal $31.25 there. 87 .now sales in the last 12 months, median $338.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 94,001 names at unique.domains/tld/now](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.json) • [.com list (7,977 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (56,178 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/now-oneword-domains/stargazers)
+**[See all 97,587 names at unique.domains/tld/now](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.json) • [.com list (8,374 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (58,406 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/now-oneword-domains/stargazers)
 
 **How many one-word .now domains are still available?**
 
-94,001 of the 114,832 .now names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+97,587 of the 118,507 .now names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .now domain cost?**
 
@@ -53,9 +53,9 @@ The first 20 names of the file in alphabetical order.
 | adoptee.now     | available | $40            | $38.99        | low    | 7      |
 | adoption.now    | available | $31.25         | $31.25        | low    | 8      |
 | adore.now       | resell    | —              | —             | low    | 5      |
-| aerate.now      | available | $38.98         | $49.98        | low    | 6      |
+| aerate.now      | available | $31.25         | $31.25        | low    | 6      |
 | afci.now        | available | $31.25         | $31.25        | low    | 4      |
-| afflatus.now    | available | $38.99         | $38.99        | low    | 8      |
+| afflatus.now    | available | $31.25         | $31.25        | low    | 8      |
 | afflux.now      | available | $31.25         | $31.25        | low    | 6      |
 | afresh.now      | resell    | —              | —             | low    | 6      |
 | afterward.now   | available | $38.99         | $38.99        | low    | 9      |
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 75,289 names in the live list today.
+- The files hold 1,000 rows of the 78,748 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
