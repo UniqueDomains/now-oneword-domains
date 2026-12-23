@@ -1,14 +1,14 @@
-# 134,057 Available One-Word .now Domains
+# 137,908 Available One-Word .now Domains
 
-134,057 one-word .now names are free to register today. Cheapest first year $31.25 at Spaceship, renewal $31.25 there. 83 .now sales in the last 12 months, median $370.
+137,908 one-word .now names are free to register today. Cheapest first year $31.25 at Spaceship, renewal $31.25 there. 82 .now sales in the last 12 months, median $412.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 134,057 names at unique.domains/tld/now](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.json) • [.com list (16,578 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (85,198 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/now-oneword-domains/stargazers)
+**[See all 137,908 names at unique.domains/tld/now](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_now_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/now-oneword-domains/raw/main/now.json) • [.com list (17,845 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (88,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/now-oneword-domains/stargazers)
 
 **How many one-word .now domains are still available?**
 
-134,057 of the 156,000 .now names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+137,908 of the 159,919 .now names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .now domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $31.25, and renews at $31.25.
 
 **What do .now domains sell for?**
 
-83 .now sales in the last 12 months, median $370.
+82 .now sales in the last 12 months, median $412.
 
 ## Download
 
@@ -40,7 +40,6 @@ The first 20 names of the file in alphabetical order.
 
 | domain          | status    | purchase_price | renewal_price | demand | length |
 | --------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abbe.now        | available | $38.98         | $49.98        | low    | 4      |
 | abi.now         | premium   | $116           | $116          | low    | 3      |
 | abuser.now      | available | $40            | $49.98        | low    | 6      |
 | academician.now | available | $31.25         | $31.25        | low    | 11     |
@@ -53,13 +52,14 @@ The first 20 names of the file in alphabetical order.
 | adjection.now   | available | $38.99         | $38.99        | low    | 9      |
 | adoptee.now     | available | $40            | $38.99        | low    | 7      |
 | adoption.now    | available | $31.25         | $31.25        | low    | 8      |
-| adore.now       | resell    | —              | —             | low    | 5      |
 | advertique.now  | available | $38.99         | $38.99        | low    | 10     |
 | aerate.now      | available | $31.25         | $31.25        | low    | 6      |
 | afci.now        | available | $31.25         | $31.25        | low    | 4      |
 | afflatus.now    | available | $31.25         | $31.25        | low    | 8      |
 | afterward.now   | available | $38.99         | $38.99        | low    | 9      |
 | agglutinin.now  | available | $38.98         | $49.98        | low    | 10     |
+| agrobiont.now   | available | $38.99         | $38.99        | low    | 9      |
+| ahjuma.now      | available | $31.25         | $31.25        | low    | 6      |
 
 ## What is in the data
 
